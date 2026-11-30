@@ -628,7 +628,7 @@
       p.mb-5 Para profundizar en la aplicación de la revisión y publicación de contenidos, se propone un caso práctico centrado en comprobar y ajustar un recurso digital:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/fHWkOujbcrw?si=KnH4y1LXPQB-O_GG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. “Publicar con criterio: comprobar, corregir y ajustar”
       p.mb-0 Se invita a profundizar en una secuencia aplicada para preparar, comprobar y publicar un contenido digital, verificar su funcionamiento y realizar ajustes cuando se identifican errores o mejoras pertinentes.
 
